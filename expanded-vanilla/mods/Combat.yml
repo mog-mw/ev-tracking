@@ -62,5 +62,4 @@ mods:
     data_paths:
       - 00 Core
     plugins:
-      - FairCare.omwaddon
       - FairCare.omwscripts
