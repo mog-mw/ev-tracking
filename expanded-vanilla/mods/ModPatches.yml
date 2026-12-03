@@ -303,7 +303,7 @@ mods:
       - Diverse Draugrs - Bloodmoon Rebalance Patch.omwaddon
       - Diverse Draugrs - TD Patch.omwaddon
       - No Fires in Bad Weather.omwscripts
-      - plaguebearers.omwscripts
+      - plaguebearers.omwaddon
 
   - name: Null's Minor Patches
     url: https://www.nexusmods.com/morrowind/mods/55897
