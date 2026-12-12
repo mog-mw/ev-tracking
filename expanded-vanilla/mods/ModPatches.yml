@@ -38,7 +38,6 @@ mods:
     download_info:
       - file_name: MOMW Patches
     data_paths:
-      - 06 Cutting Room Floor+BCOM Patch
       - 14 Mines and Caverns MOMW Patch
       - 80 RoHT+Kogoruhn Extinct City Patch
       - 11 Mamaea Awakened OpenMW Patch
@@ -129,7 +128,6 @@ mods:
       - OAAB_Grazelands_Mines_and_Caverns_patch.esp
       - Adventurer's backpack no-choice.esp
       - Imperial Factions.ESP
-      - CRFJobs_BCoM_patch.esp
       - RC_VivecsMuatra.ESP
       - QCVL_BCoM_fix.esp
       - Tel Eurus Anticheese.esp

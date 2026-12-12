@@ -4,13 +4,14 @@ mods:
   - name: Morrowind Enhanced Textures
     url: https://www.nexusmods.com/morrowind/mods/46221
     download_info:
-      - file_name: Morrowind Enhanced Textures 6.1
+      - file_name: Morrowind Enhanced Textures 7.0
+        extract_to: main
       - file_name: MET 6 Atlas textures
         extract_to: atlas
       - file_name: Interface and main menu
     data_paths:
-      - MET 6-1 main
-      - Interface
+      - main
+      - Interface and main menu/Interface
       - atlas
 
   - name: The Doors of Oblivion Full Upscale

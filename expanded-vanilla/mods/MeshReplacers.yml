@@ -7,7 +7,6 @@ mods:
       - file_name: Morrowind Optimization Patch
     data_paths:
       - 00 Core
-      - 04 Better Vanilla Textures
       - 05 Graphic Herbalism Patch
       - 02 Weapon Sheathing Patch
 

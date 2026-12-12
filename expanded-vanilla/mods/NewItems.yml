@@ -127,8 +127,6 @@ mods:
     url: https://www.nexusmods.com/morrowind/mods/56764
     download_info:
       - file_name: Hist Helms - Lefemm
-    data_paths:
-      - Hist Helms - Lefemm
 
   - name: Stormkiss Reforged
     url: https://www.nexusmods.com/morrowind/mods/44565

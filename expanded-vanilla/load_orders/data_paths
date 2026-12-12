@@ -19,7 +19,6 @@ CuttingRoomFloor/Cutting Room Floor - Modular Patches/Tamriel Rebuilt/Data Files
 CuttingRoomFloor/Cutting Room Floor - Modular Patches/Tomb of the Snow Prince/Data Files
 CuttingRoomFloor/optimized_banner/Data Files
 CuttingRoomFloor/Cutting Room Floor - High Resolution Textures/Data Files
-MOMWPatches/06 Cutting Room Floor+BCOM Patch
 ArtifactsReinstated/Data Files
 MinesandCaverns/Mines and Caverns
 MOMWPatches/14 Mines and Caverns MOMW Patch
@@ -55,7 +54,6 @@ OAABData/01 OpenMW Functions
 MeshFixv12
 CorrectMeshes/Data Files
 MorrowindOptimizationPatch/00 Core
-MorrowindOptimizationPatch/04 Better Vanilla Textures
 GraphicHerbalismMWSEandOpenMWEdition/00 Core + Vanilla Meshes
 GraphicHerbalismMWSEandOpenMWEdition/01 Optional - Smoothed Meshes
 MorrowindOptimizationPatch/05 Graphic Herbalism Patch
@@ -88,8 +86,8 @@ SolstheimTomboftheSnowPrince/199 Patch - Forceful Travel NPC Override
 SolstheimTomboftheSnowPrince/200 Addon - Missing Snow Armor Pieces
 SolstheimTomboftheSnowPrince/201 Addon - Fierce Wolf Helms
 CybvepsJesterStashofTweaksandPatches/BetterBloodmoonDirections
-MorrowindEnhancedTextures/MET 6-1 main
-MorrowindEnhancedTextures/Interface
+MorrowindEnhancedTextures/main
+MorrowindEnhancedTextures/Interface and main menu/Interface
 MorrowindEnhancedTextures/atlas
 SolstheimTomboftheSnowPrince/010 Solstheim - HD Worldspace Graphical Replacer
 DwemerMeshImprovement
@@ -536,7 +534,7 @@ MOMWPatches/41 Blademeister+Daedric Shrine Overhaul Sheogorath Patch
 ArgonianFullHelmsLoreIntegratedandModdersResourcev11/Argonian Full Helms Lore Integrated v1.1/Data Files
 BootsforBeastsAmenophisRevision/0 Core
 BootsforBeastsAmenophisRevision/TR
-HistHelmsMoreArgonianShapedHelms/Hist Helms - Lefemm
+HistHelmsMoreArgonianShapedHelms
 ProtectedBeasts/00 Core
 ProtectedBeasts/01 Argonian Full Helms
 ProtectedBeasts/02 Argonian Full Helms Tamriel Data

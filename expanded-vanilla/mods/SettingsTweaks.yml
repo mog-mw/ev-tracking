@@ -285,6 +285,12 @@ mods:
       object paging active grid = true
       object paging min size = 0.023
 
+  - name: Clustered Lighting
+    settings: |
+      [Shaders]
+      clustered lighting = true
+      force per pixel lighting = true
+
   - name: Shadows
     settings: |
       [Shadows]
