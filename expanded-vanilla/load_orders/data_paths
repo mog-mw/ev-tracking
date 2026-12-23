@@ -563,13 +563,8 @@ CharacterSoundOverhaul
 CharacterSoundOverhaul/Higher Bitrate Sounds
 openmwfootsteps
 openmwanimatedlevitation
-S3maphoreOpenMWMusicManagementfromtheFuture/00 Core
-S3maphoreOpenMWMusicManagementfromtheFuture/01 Tamriel Rebuilt Playlists
-S3maphoreOpenMWMusicManagementfromtheFuture/02 Project Cyrodiil Playlists
-S3maphoreOpenMWMusicManagementfromtheFuture/03 Muse Expansion Playlists
-S3maphoreOpenMWMusicManagementfromtheFuture/04 Vindsvept Solstheim
-S3maphoreOpenMWMusicManagementfromtheFuture/05 Secrets of the Crystal City
-S3maphoreOpenMWMusicManagementfromtheFuture/06 Songbook of the North
+S3maphoreMusicThatMovesWiththeWorld/00 Core
+S3maphoreMusicThatMovesWiththeWorld/02 Songbook of the North
 MUSEMusicExpansionHlaalu/MUSE Expansion - Hlaalu
 MUSEMusicExpansionHlaalu/MUSE Expansion - Hlaalu (S3maphore patch)
 MUSEMusicExpansionAshlander/MUSE Expansion - Ashlander
