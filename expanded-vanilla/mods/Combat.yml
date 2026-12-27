@@ -36,7 +36,6 @@ mods:
     download_info:
       - file_name: Bullseye
     plugins:
-      - BullseyeGMSTs.omwaddon
       - Bullseye.omwscripts
 
   - name: Arrow Stick (OpenMW)
